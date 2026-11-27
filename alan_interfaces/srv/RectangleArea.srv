@@ -1,0 +1,8 @@
+# ---- İstek (request) ----
+float64 width
+float64 height
+---
+# ---- Yanıt (response) ----
+float64 area
+bool success
+string message
